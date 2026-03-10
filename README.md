@@ -18,4 +18,4 @@ A simple data analysis project using Python, Pandas and Matplotlib to explore ho
 
 ## Output
 
-The project generates a chart file called `housing_chart.png`.
+The project generates a chart file called `housing_chart.png`.# dublin-housing-analysis
